@@ -7,4 +7,4 @@ To configure which fields are shown in the "Show" view of a model, use the show 
       field :author_name
     end
   end
-end```
+end
