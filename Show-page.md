@@ -17,6 +17,8 @@ CmAdmin.config do |config|
           field :opening_amount, as: :money
           field :status, as: :tag
           field :redirection_url, as: :link
+          field :image, as: :link
+          field :image, as: :preview
         end
       end
     end
