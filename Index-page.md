@@ -1,8 +1,9 @@
 Assume we have the following table, how would the index page DSL look like.
 
 Model - User
-`
-Field name    -    Datatype    -    Ruby type                                        Filter
+
+
+`Field name    -    Datatype    -    Ruby type                                        Filter`
 
 first_name         String                                                            One input box to search first_name,last_name + more field
 last_name          String
