@@ -19,7 +19,7 @@ about_me           Text
 work_start_time    Time                                                              DateRange, custom filter name, filter scope
 work_end_time      Time
 working_from       Date`
-
+```
 
 Charith DSL:
 
