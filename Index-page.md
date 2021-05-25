@@ -23,14 +23,17 @@ working_from       Date`
 
 Charith DSL:
 
-``
+```
+Sample dsl code
+```
 
 Explanation (Optional):
-* 
+* Points if any to be explained
 
 Tiwari DSL:
-
-``
+```
+Sample dsl code
+```
 
 Explanation (Optional):
-* 
+* Points if any to be explained
