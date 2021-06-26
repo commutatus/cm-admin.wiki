@@ -1,6 +1,7 @@
 Add the following page to get the edit page
 
 ```
+cm_admin do
   cm_edit do
     form_field :first_name, input_type: :string
     form_field :last_name, input_type: :string
@@ -14,4 +15,5 @@ Add the following page to get the edit page
     form_field :profile_image, input_type: :single_file_upload
     form_field :pictures, input_type: :multi_file_upload
   end
+end
 ```
