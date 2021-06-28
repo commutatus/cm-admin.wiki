@@ -19,6 +19,7 @@ cm_admin do
       field :pictures, field_type: :attachment
     end
 end
+```
 
 ### Field Type:
 
