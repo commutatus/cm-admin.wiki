@@ -15,7 +15,8 @@ Range of date can be selected in the date picker.
 
 ```filter(:published_on, :date, placeholder: 'Published date')```
 
-## Range filter - Used for numeric type DB columns like integer, float, decimal, etc. Two input boxes will be provided in the FE where lower and upper limits can be added.
+## Range filter
+Used for numeric type DB columns like integer, float, decimal, etc. Two input boxes will be provided in the FE where lower and upper limits can be added.
 
 ```filter(:age, :range, placeholder: 'Voters age')```
 
