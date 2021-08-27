@@ -1,3 +1,15 @@
+# Filters
+
+Filter dsl to be added here
+
+# Export
+
+Export section to be added
+
+# Table
+
+Table dsl to be added here
+
 Assume we have the following table, how would the index page DSL look like.
 
 Model - User
