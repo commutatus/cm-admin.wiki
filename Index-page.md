@@ -1,11 +1,11 @@
 # Filters
 
-```
+
 # General structure: filter(db_column_name, filter_type=default_type, option={}, &block)
 # Accepted value for filter_type = [:search, :date, :range, :dropdown, :checkbox]
 
 # 1. Search filter - Search based on single or combination of DB columns
-filter([:first_name, :last_name, :email], :search, placeholder: 'Search based on user name and email')
+```filter([:first_name, :last_name, :email], :search, placeholder: 'Search based on user name and email')```
 
 # 2. Date filter - Range of date can be selected in the date picker.
 filter(:published_on, :date, placeholder: 'Published date')
@@ -21,8 +21,6 @@ filter(:status, :dropdown,
 
 # 5. Checkbox - It can be used for boolean fields for filtering the records with true or false value only. Defaultly it will be unchecked.
 filter(:is_admin, :checkbox, placeholder: 'Is Admin?', checked: true)
-
-```
 
 # Export
 
