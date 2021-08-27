@@ -8,7 +8,28 @@ Export section to be added
 
 # Table
 
-Table dsl to be added here
+```
+    cm_index do
+      page_title "Project mapping lists"
+      page_description "To list basic information about user 1"
+      filter([:first_name, :last_name], :search, placeholder: 'Search based on user name and email')
+      filter ['date_of_birth'], :date, placeholder: 'When you are born?'
+      column :id
+      column :first_name, exportable: true
+      column :last_name
+      column :gender
+      # column :linkedin_url, field_type: :association, custom_method: "profile.linkedin_url"
+      column :github_url, field_type: :custom, helper_method: "user_github_url"
+      # column :opening_balance, field_type: :custom, helper_method: "format_money"
+      column :age
+      column :date_of_birth
+      column :dob_with_time
+      column :short_bio
+      column :weight
+      # column :interests
+    end
+```
+
 
 Assume we have the following table, how would the index page DSL look like.
 
