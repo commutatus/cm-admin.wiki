@@ -18,7 +18,8 @@ Accepted value for filter_type = [:search, :date, :range, :dropdown, :checkbox]
 ```filter(:status, :dropdown,
 	collection: { User.statuses.map{|x| [x.name, x.id]} }, # Values for the dropdown.
 	multiselect: true, # Defaultly will be false.
-	placeholder: 'Registration status')```
+	placeholder: 'Registration status')
+```
 
 5. Checkbox - It can be used for boolean fields for filtering the records with true or false value only. Defaultly it will be unchecked.
 ```filter(:is_admin, :checkbox, placeholder: 'Is Admin?', checked: true)```
