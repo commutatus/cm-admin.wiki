@@ -5,7 +5,8 @@ General structure:
 ```filter(db_column_name, filter_type=default_type, option={}, &block)```
 Accepted value for filter_type = [:search, :date, :range, :dropdown, :checkbox]
 
-1. Search filter - Search based on single or combination of DB columns
+## Search filter
+Search based on single or combination of DB columns
 
 ```filter([:first_name, :last_name, :email], :search, placeholder: 'Search based on user name and email')```
 
