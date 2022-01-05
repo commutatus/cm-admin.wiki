@@ -41,6 +41,8 @@ Export section to be added
 
 # Table
 
+### Syntax
+
 ```
     cm_index do
       page_title "Project mapping lists"
