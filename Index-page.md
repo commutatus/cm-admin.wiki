@@ -63,7 +63,7 @@ Export section to be added
     end
 ```
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Option name | Values      | Description |
+| ----------- | ----------- | ----------- |
+| Header      | Title       | Description |
+| Paragraph   | Text        | Description |
