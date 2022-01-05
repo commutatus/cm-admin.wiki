@@ -63,7 +63,10 @@ Export section to be added
     end
 ```
 
-| Option name | Values      | Description |
-| ----------- | ----------- | ----------- |
-| Header      | Title       | Description |
-| Paragraph   | Text        | Description |
+| Option name | Format      | Possible values  | Description |
+| ----------- | ----------- | ---------------- | ----------- |
+| header      | String      |                  | When you want to change the table header |
+| exportable  | Boolean     | [true, false]    | By default true, each column is exportable. This can be set false and it wont appear in export modal |
+| field_type  | Symbol      | [:integer, :decimal, :string, :datetime, :text, :custom, :link, :enum, :tag, :attachment]| By default string|
+| format      | String      |                  | When field_type is datetime, Pass in this option |
+| helper_method | String    |                  | When field_type is custom, Pass in this option. It accepts object and column_name as argument |
