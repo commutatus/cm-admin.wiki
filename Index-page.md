@@ -1,7 +1,7 @@
-# Filters
+# Filter
 
 
-## General structure:
+## Syntax
 ```filter(db_column_name, filter_type=default_type, option={}, &block)```
 Accepted value for filter_type = [:search, :date, :range, :dropdown, :checkbox]
 
@@ -41,14 +41,10 @@ Export section to be added
 
 # Table
 
-### Syntax
+## Syntax
 
 ```
     cm_index do
-      page_title "Project mapping lists"
-      page_description "To list basic information about user 1"
-      filter([:first_name, :last_name], :search, placeholder: 'Search based on user name and email')
-      filter ['date_of_birth'], :date, placeholder: 'When you are born?'
       column :id
       column :first_name, exportable: true
       column :last_name
@@ -65,6 +61,8 @@ Export section to be added
     end
 ```
 
+## Option Description
+
 | Option name | Format      | Possible values  | Description |
 | ----------- | ----------- | ---------------- | ----------- |
 | header      | String      |                  | When you want to change the table header |
@@ -72,3 +70,17 @@ Export section to be added
 | field_type  | Symbol      | [:integer, :decimal, :string, :datetime, :text, :custom, :link, :enum, :tag, :attachment]| By default string|
 | format      | String      |                  | When field_type is datetime, Pass in this option |
 | helper_method | String    |                  | When field_type is custom, Pass in this option. It accepts object and column_name as argument |
+
+## Example
+
+```
+    cm_index do
+      column :id
+      column :first_name, header: "First Name"
+      column :last_name, exportable: true
+      column :github_url, field_type: :custom, helper_method: "user_github_url"
+      column :date_of_birth, field_type: :datetime, format: "%b %d, %Y"
+      column :user_type, field_type: :enum
+      column :status, field_type: :tag
+    end
+```
