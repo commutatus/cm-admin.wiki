@@ -1,17 +1,17 @@
 # Filter
 
-** Syntax **
+**Syntax**
 ```
 filter(db_column_name, filter_type=default_type, option={}, &block)
 ```
 
-** Option Description **
+**Option Description**
 
 | Option name | Format      | Possible values  | Description |
 | ----------- | ----------- | ---------------- | ----------- |
 | filter_type | symbol      | [:search, :date, :range, :dropdown, :checkbox] | |
 
-** Example **
+**Example**
 
 ```
 # Search based on single or combination of DB columns
@@ -39,7 +39,7 @@ Export section to be added
 
 # Table
 
-** Syntax **
+**Syntax**
 
 ```
     cm_index do
@@ -47,7 +47,7 @@ Export section to be added
     end
 ```
 
-** Option Description **
+**Option Description**
 
 | Option name | Format      | Possible values  | Description |
 | ----------- | ----------- | ---------------- | ----------- |
@@ -57,7 +57,7 @@ Export section to be added
 | format      | String      |                  | When field_type is datetime, Pass in this option |
 | helper_method | String    |                  | When field_type is custom, Pass in this option. It accepts object and column_name as argument |
 
-** Example **
+**Example**
 
 ```
     cm_index do
