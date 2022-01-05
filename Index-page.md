@@ -45,19 +45,7 @@ Export section to be added
 
 ```
     cm_index do
-      column :id
-      column :first_name, exportable: true
-      column :last_name
-      column :gender
-      # column :linkedin_url, field_type: :association, custom_method: "profile.linkedin_url"
-      column :github_url, field_type: :custom, helper_method: "user_github_url"
-      # column :opening_balance, field_type: :custom, helper_method: "format_money"
-      column :age
-      column :date_of_birth
-      column :dob_with_time
-      column :short_bio
-      column :weight
-      # column :interests
+      column :column_name
     end
 ```
 
