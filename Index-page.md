@@ -2,7 +2,17 @@
 
 
 ## Syntax
-```filter(db_column_name, filter_type=default_type, option={}, &block)```
+```
+filter(db_column_name, filter_type=default_type, option={}, &block)
+```
+
+## Option Description
+
+| Option name | Format      | Possible values  | Description |
+| ----------- | ----------- | ---------------- | ----------- |
+
+## Example
+
 Accepted value for filter_type = [:search, :date, :range, :dropdown, :checkbox]
 
 ## Search filter
