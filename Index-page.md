@@ -62,3 +62,8 @@ Export section to be added
       # column :interests
     end
 ```
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
