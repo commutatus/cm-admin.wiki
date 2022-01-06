@@ -13,3 +13,4 @@ Base format of the index page is as following
       end
 ```
 
+![](https://cm-admin.s3.ap-south-1.amazonaws.com/wiki/cm-admin-index-demo.png)
