@@ -1,4 +1,15 @@
+Base format of the index page is as following
 
-# Export
+```
+      cm_index do
+        page_title 'Transaction'
+        page_description 'View all your transaction here'
 
-Export section to be added
+        filter [:code], :search, placeholder: 'Search'
+
+        column :id
+        column :code
+        column :description
+      end
+```
+
