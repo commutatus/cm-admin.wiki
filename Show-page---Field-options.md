@@ -14,6 +14,9 @@ field :column_name, label: 'Label value'
 
 # Field Type
 
+| Field Type  | Description |
+| ----------- | ----------- |
+| string      | By default, the field type will be considered string. It does not require any additional parameter. |
 **string**
 > By default, the field type will be considered string. It does not require any additional parameter.
 
