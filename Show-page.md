@@ -5,10 +5,12 @@ To configure which fields are shown in the "Show" view of a model, use the show 
 cm_admin do
   actions only: []
   cm_show page_title: :code, page_description: :description do
-    cm_show_section 'Coupon details' do
-      field :id, label: 'ID'
-      field :code
-      field :description
+    tab :course_layout, '' do
+      cm_show_section 'Coupon details' do
+        field :id, label: 'ID'
+        field :code
+        field :description
+      end
     end
   end
 end
