@@ -1,12 +1,18 @@
-Syntax
+# Syntax
+```
+field :column_name, label: 'Label value'
+```
 
 # Option Description
 
 | Option name | Format      | Possible values  | Description |
 | ----------- | ----------- | ---------------- | ----------- |
-| filter_type | symbol      | [:search, :date, :range, :dropdown, :checkbox] | |
+| label       | string      |                  | By default column name is titleized. If passed it will overwrite. |
+| field_type  | symbol      | [:string, :integer, :decimal, :datetime, :link, :attachment, :tag, :enum] | More details can be found below |
 
-### Field Type:
+
+
+# Field Type
 
 **string**
 > By default, the field type will be considered string. It does not require any additional parameter.
