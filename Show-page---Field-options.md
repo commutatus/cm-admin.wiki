@@ -1,5 +1,10 @@
 Syntax
 
+# Option Description
+
+| Option name | Format      | Possible values  | Description |
+| ----------- | ----------- | ---------------- | ----------- |
+| filter_type | symbol      | [:search, :date, :range, :dropdown, :checkbox] | |
 
 ### Field Type:
 
