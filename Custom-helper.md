@@ -1,7 +1,13 @@
 **Description**
 
-To define or use helper inside the CmAdmin pages, it has to follow the folder structure.
+1. Existing helper defined in cm_admin already can be reused in the partial that is called.
+2. To define or use custom(own) helper inside the CmAdmin pages, it has to follow the folder structure.
 
+Option 1
+
+
+Option 2
+------------------------------------------------------
 Inside the `app/helpers/cm_admin/custom_helper.rb`
 ```
 module CmAdmin::CustomHelper
@@ -19,3 +25,5 @@ Helper methods can be used in two places. Through DSL and through partial files
 ```
 column :duration, header: "Duration", field_type: :custom, helper_method: "link_to_submission"
 ```
+
+
