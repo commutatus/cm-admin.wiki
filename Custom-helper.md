@@ -4,6 +4,9 @@
 2. To define or use custom(own) helper inside the CmAdmin pages, it has to follow the folder structure.
 
 Option 1
+------------------------------------------------------
+Inside the custom partial created by the user, they can use helper methods like `page_title` which is already defined.
+All the existing helper defined in cm_admin can be found [here](https://github.com/commutatus/cm-admin/tree/develop/lib/cm_admin/view_helpers)
 
 
 Option 2
