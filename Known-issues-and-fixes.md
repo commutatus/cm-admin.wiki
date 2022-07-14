@@ -6,3 +6,5 @@
 **Solution**:
 Run the following command
 `rake cm_admin:webpacker:compile`
+
+After adding the CM-admin gem to your project you must ensure to run the cm admin webpacker compile command.
