@@ -17,3 +17,4 @@ Here you can find detailed documentation about how to install, setup and configu
 * [4 Edit page](https://github.com/commutatus/cm-admin/wiki/4.-Edit-page)
 * [5 Custom action](https://github.com/commutatus/cm-admin/wiki/5.-Custom-Action)
 * [6 Custom Assest](https://github.com/commutatus/cm-admin/wiki/Custom-CSS-and-JS-for-the-page)
+* [7 Known Issues and fixes](https://github.com/commutatus/cm-admin/wiki/Known-issues-and-fixes)
