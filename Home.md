@@ -18,5 +18,8 @@ Here you can find detailed documentation about how to install, setup and configu
 * [5 Custom action](https://github.com/commutatus/cm-admin/wiki/5.-Custom-Action)
 * [6 Custom Assest](https://github.com/commutatus/cm-admin/wiki/Custom-CSS-and-JS-for-the-page)
 
+### Installation video:
+[CM admin installation video](https://app.weet.co/play/be169698/cm-admin-installation-steps)
+
 Check out for Known issues and its fixes:
 * [Known Issues and fixes](https://github.com/commutatus/cm-admin/wiki/Known-issues-and-fixes)
